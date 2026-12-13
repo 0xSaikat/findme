@@ -9,7 +9,7 @@ except FileNotFoundError:
 
 setup(
     name="findme-osint",
-    version="1.0.7",  
+    version="1.0.8",  
     py_modules=["findme"],
     include_package_data=True,
     data_files=[
@@ -26,7 +26,7 @@ setup(
         "termcolor>=1.1.0",
     ],
     author="Sakil Hasan Saikat (0xSaikat)",
-    author_email="saikat@hackbit.org",
+    author_email="saikat@hackzar.com",
     description="Hunt down social media accounts by username across 400+ social networks",
     long_description=long_description,
     long_description_content_type="text/markdown",
@@ -34,7 +34,7 @@ setup(
     project_urls={
         "Bug Tracker": "https://github.com/0xSaikat/findme/issues",
         "Source Code": "https://github.com/0xSaikat/findme",
-        "Homepage": "https://saikat.hackbit.org",
+        "Homepage": "https://hackzar.com",
     },
     classifiers=[
         "Programming Language :: Python :: 3",
@@ -54,6 +54,6 @@ setup(
         "Topic :: Internet",
         "Environment :: Console",
     ],
-    keywords="osint cybersecurity username-search reconnaissance social-media hackbit findme",
+    keywords="osint cybersecurity username-search reconnaissance social-media hackzar findme",
     python_requires='>=3.6',
 )

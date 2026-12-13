@@ -162,7 +162,7 @@ To add support for new platforms, edit `data.json` with the platform details:
 ## 🔗 Links
 
 - **PyPI Package:** [pypi.org/project/findme-osint](https://pypi.org/project/findme-osint/)
-- **Web Version:** [findme.hackzar.com](https://findme.hackzar.com)
+- **Web Version:** [findme.0xsaikat.qzz.io](https://findme.0xsaikat.qzz.io)
 - **GitHub Repository:** [github.com/0xSaikat/findme](https://github.com/0xSaikat/findme)
 - **Documentation:** [GitHub Wiki](https://github.com/0xSaikat/findme/wiki)
 - **Report Issues:** [GitHub Issues](https://github.com/0xSaikat/findme/issues)
