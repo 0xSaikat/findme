@@ -4,7 +4,7 @@
 ![PyPI](https://img.shields.io/pypi/v/findme-osint?color=blue&label=PyPI) ![Downloads](https://img.shields.io/pypi/dm/findme-osint?color=green) ![License](https://img.shields.io/github/license/0xSaikat/findme) ![Python](https://img.shields.io/pypi/pyversions/findme-osint)
 FindME is a powerful and simple-to-use CLI-based tool that helps users search for social media and online platform profiles associated with a given username. Whether you're performing reconnaissance, verifying your digital footprint, or simply curious about username availability, FindME provides results quickly and efficiently.
 
-![logo](bg.jpeg)
+![logo](bg.png)
 ![logo](findme.png)
 
 **🔍 Hunt down social media accounts by username across 400+ social networks**
